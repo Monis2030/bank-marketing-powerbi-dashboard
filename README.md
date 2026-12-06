@@ -31,11 +31,14 @@ Based on the analysis, I developed recommendations focused on:
 - Campaign efficiency
 
 ## Dashboard Preview
-*(Add a screenshot of your dashboard here.)*
+<img width="1295" height="705" alt="image" src="https://github.com/user-attachments/assets/2bf31adf-cb53-4d7a-8411-9212b4973804" />
+<img width="1296" height="705" alt="image" src="https://github.com/user-attachments/assets/50a0dbbf-cf9b-427b-9cd1-c6830879bdb8" />
+
+
 
 ## How to View
 Download the `.pbix` file from this repository and open it in Power BI Desktop.
 
 ## Data Source
-Moro, S., Rita, P., & Cortez, P. (2014). *Bank Marketing* [Dataset]. UCI Machine Learning Repository.<img width="2530" height="1265" alt="image" src="https://github.com/user-attachments/assets/4a8e7672-5f14-4692-a24b-9afac75f25a0" />
+Moro, S., Rita, P., & Cortez, P. (2014). *Bank Marketing* [Dataset]. UCI Machine Learning Repository.
 
